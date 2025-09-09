@@ -68,3 +68,11 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# Create React Native app
+npx react-native init HealthMobileApp
+
+# Install dependencies
+npm install aws-amplify @aws-amplify/ui-react-native
+npm install react-native-ble-plx # For Bluetooth
